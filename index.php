@@ -6,6 +6,10 @@
     <title>Início</title>
 </head>
 <body>
-    
+    <form action="" method="post">
+        Login:<br>
+        <input type="text" name="login" id="">
+        Senha:
+    </form>
 </body>
 </html>
