@@ -30,7 +30,6 @@ include "funcoes.php";
     </form>
 <hr>
 <br>
-    <form action="" method="post">
         <input type="submit" value="Cadastrar" name="Cadastrar">
     </form>
 </body>
