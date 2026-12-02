@@ -35,4 +35,25 @@
             echo "Error: ". $sql;
         }
     }
+
+    function verificarVariaveis($nome,$senha){
+        if(!isset($nome) && !isset($senha)){
+            header("location:index.php");
+            exit();
+        }
+    }
+
+     function mostrar($conexao, $tabela){
+        
+        $sql = "SELECT * FROM $tabela";
+        
+        $resultado = $conexao->query($sql);
+
+        while($linha = $resultado->fetch_assoc()){
+            foreach($linha as $coluna => $valor){
+                echo $coluna . ": ". $valor ."<br>";
+            }
+            echo "<br>";
+        }
+    }
 ?>
